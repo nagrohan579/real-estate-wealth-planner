@@ -4,6 +4,7 @@
   --bg-color: #ffffff;
   --text-color: #000000;
   --border-color: #000000;
+  --breakeven-color: #15803d; /* green-700 equivalent */
 }
 
 html,
@@ -77,6 +78,11 @@ body {
   box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 1);
 }
 
+.result-card.breakeven {
+  border-color: var(--breakeven-color);
+  box-shadow: 4px 4px 0px 0px var(--breakeven-color);
+}
+
 .card-header {
   background: #000;
   color: #fff;
@@ -84,6 +90,11 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
+
+.card-header.breakeven {
+  background: var(--breakeven-color);
+  color: #fff;
 }
 
 .card-body {

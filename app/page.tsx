@@ -468,9 +468,9 @@ export default function Home() {
                 }
 
                 return (
-                  <div key={data.year} className="result-card">
+                  <div key={data.year} className={`result-card ${isBreakeven ? "breakeven" : ""}`}>
                     <div
-                      className={`card-header ${isBreakeven ? "bg-green-700" : ""}`}
+                      className={`card-header ${isBreakeven ? "breakeven" : ""}`}
                     >
                       <h4 className="font-bold text-lg mono">
                         YEAR {data.year}{" "}
