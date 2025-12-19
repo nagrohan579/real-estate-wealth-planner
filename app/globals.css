@@ -88,8 +88,7 @@ body {
   color: #fff;
   padding: 0.75rem;
   display: flex;
-  justify-content: space-between;
-  align-items: center;
+  align-items: flex-start;
 }
 
 .card-header.breakeven {
@@ -133,6 +132,9 @@ body {
   font-weight: bold;
   padding: 2px 6px;
   text-transform: uppercase;
+  display: inline-block;
+  width: fit-content;
+  align-self: flex-start;
 }
 
 /* Toggle Switch */

@@ -472,16 +472,22 @@ export default function Home() {
                     <div
                       className={`card-header ${isBreakeven ? "breakeven" : ""}`}
                     >
-                      <h4 className="font-bold text-lg mono">
-                        YEAR {data.year}{" "}
+                      <div className="flex flex-col w-full">
+                        <div className="flex justify-between items-center w-full">
+                          <h4 className="font-bold text-lg mono">
+                            YEAR {data.year}
+                          </h4>
+                          <div className="text-xs font-mono whitespace-nowrap flex-shrink-0">
+                            {data.propsOwned} Props | {data.loansActive} Active Loans
+                          </div>
+                        </div>
                         {isBreakeven && (
-                          <span className="breakeven-badge ml-2">
-                            BREAKEVEN REACHED
-                          </span>
+                          <div className="w-fit">
+                            <span className="breakeven-badge mt-1 inline-block">
+                              BREAKEVEN REACHED
+                            </span>
+                          </div>
                         )}
-                      </h4>
-                      <div className="text-xs font-mono">
-                        {data.propsOwned} Props | {data.loansActive} Active Loans
                       </div>
                     </div>
 
